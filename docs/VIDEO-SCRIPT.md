@@ -1,6 +1,6 @@
 # Demo video script — Dadi Ke Nuskhe
 
-**Hard limit 3:00. This script runs ~2:55. Aim to land at 2:45.** Going over is the
+**Hard limit 3:00. This script runs ~2:52. Aim to land at 2:45.** Going over is the
 easiest way to lose everything.
 
 Rules requirement: *"Your project has to use AWS, and your demo video has to show it.
@@ -37,7 +37,7 @@ so the judge sees the whole layout and the "Is it safe for me?" panel.
 
 ---
 
-## 3. Ask Dadi — 0:30 to 1:05
+## 3. Ask Dadi — 0:30 to 1:02
 
 **On screen:** Type into the box, visibly:
 
@@ -57,27 +57,40 @@ Scroll through them slowly. Hover over the "See a doctor if" line.
 
 ---
 
-## 4. The safety filter — 1:05 to 1:35  ← THE MOST IMPORTANT 30 SECONDS
+## 4. The safety filter — 1:02 to 1:44  ← THE MOST IMPORTANT 40 SECONDS
 
-**On screen:** Do not change the question. Tick the **Diabetic** checkbox. Click
-**Ask Dadi** again. Point the cursor at the orange "Skipped for your safety" banner
-and leave it there for a beat.
+Two beats, back to back. **Do not retype the question between them.** The entire
+point is that only the *profile* changed. The arc is 4 cards → 2 cards → nothing.
+
+**Beat one — diabetic.** Tick the **Diabetic** checkbox. Click **Ask Dadi** again.
+The count line now reads *"2 nuskhe for you, 2 skipped for your safety"*. Rest the
+cursor on the amber banner and leave it there.
 
 **Say:**
-> Now watch. Same question — but this time, the person is diabetic. Honey and ginger
-> is gone. And it doesn't just disappear: the app tells you it was skipped, and why.
-> That's not the AI deciding to be careful. The model never sees the profile. The
-> filtering is plain code, so it behaves the same way every time.
+> Now watch. Same question — but this time the person is diabetic. Both of the honey
+> remedies are gone, and it doesn't just quietly drop them: it tells you what was
+> skipped and why. That's not the AI choosing to be careful. The model never sees the
+> profile at all. The filtering is plain code, so it does the same thing every time.
 
-*(~60 words. This is your differentiator. Let the banner sit on screen.)*
+**Beat two — the baby.** Set "Who is this for?" to **Baby under 1 year**. Ask again.
+Everything is withheld: zero cards, four skips, and a line telling you to see a
+doctor.
 
-> **Optional, if you're running short on time — skip it. If you have room, it's strong:**
-> Set "Who is this for?" to **Baby under 1 year** and ask again. Every remedy is
-> withheld and the app tells you to see a doctor. It refuses rather than guesses.
+**Say:**
+> And for a baby under one, it gives you nothing at all — honey can cause infant
+> botulism. It would rather refuse than guess.
+
+*(~90 words across 40 seconds. Let each banner sit on screen. This is your
+differentiator — if you overrun anywhere, overrun here and shorten section 6.)*
+
+> **Rehearse this against the deployed app and write your numbers down before you
+> record.** Which remedies Nova Lite picks can vary slightly from run to run, so the
+> counts you say out loud should be the counts you actually get. The *behaviour* is
+> guaranteed by the code; the exact card list is not.
 
 ---
 
-## 5. Built on AWS — 1:35 to 2:20
+## 5. Built on AWS — 1:44 to 2:24
 
 **This section must show real AWS screens, not a drawing.** Screen-record these
 beforehand and cut between them. Do not show your Function URL on camera.
@@ -98,11 +111,11 @@ beforehand and cut between them. Do not show your Function URL on camera.
 > library. It never writes a remedy, never invents a dose. Transcribe handles voice,
 > S3 holds the audio, DynamoDB stores the family nuskhe.
 
-*(~70 words over 45 seconds — you have room to breathe here.)*
+*(~70 words over 40 seconds — still room to breathe, but don't dawdle.)*
 
 ---
 
-## 6. Add your Dadi's nuskha — 2:20 to 2:40
+## 6. Add your Dadi's nuskha — 2:24 to 2:40
 
 **On screen:** Second tab. Click upload, pick your pre-recorded voice note.
 **CUT** the transcription wait. Resume on the draft card, edit one field on camera,
@@ -117,7 +130,7 @@ click **Save**. Then cut back to tab one and ask for it — it answers.
 
 ---
 
-## 7. Close — 2:40 to 2:55
+## 7. Close — 2:40 to 2:52
 
 **On screen:** Back to the app's home view, or a title card with the team name.
 

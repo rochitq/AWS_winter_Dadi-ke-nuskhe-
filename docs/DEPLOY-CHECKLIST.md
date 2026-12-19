@@ -146,6 +146,35 @@ the README.
 | `AccessDeniedException` on dynamodb or s3 | a policy is missing | redo step 4d |
 | 200 but `cards` is empty | the model matched nothing — try the exact test event text before worrying |
 
+### If the matching is poor
+
+Nova Lite only has to do one job: read the catalogue of `{id, name, helps_with}` and
+pick up to four ids. It is more than good enough for that, and it is very cheap. Try
+these **in order** — the first two are free and usually enough:
+
+1. **Check the `helps_with` keywords first.** If "khansi" returns nothing, the gap is
+   almost always a missing keyword in `nuskhe.json`, not the model. Add it and
+   re-upload. This fixes most bad matches.
+2. **Try the question in plain English.** If English works and Hinglish doesn't, it is
+   a keyword problem, not a model problem — go back to step 1.
+3. **Only then consider a bigger model.** `MODEL_ID` is an environment variable
+   (step 4c), so swapping is one console field and a **Save** — no code change.
+
+> **If you think you might want to swap, request the access tonight.** Bedrock model
+> access is granted per model, and that grant is the one thing in this build with a
+> waiting period. Go to Model access and request **Nova Pro** (and a Claude model, if
+> you want the option) *now*, alongside Nova Lite. Costs nothing to be approved for a
+> model you never use. You cannot do this at 9pm tomorrow.
+>
+> To get the exact model id, open **Bedrock → Model catalog**, click the model, and
+> copy the id shown there. Do not guess it and do not copy one from a blog — the
+> Bedrock id format is not the same as the one in Anthropic's own SDK docs, and a
+> wrong id gives you a `ValidationException` that looks like a permissions problem.
+
+**Our recommendation: keep Nova Lite.** The architecture caps how much a better model
+could help — it returns ids, not text, so a smarter model gives you slightly better
+matching and nothing else. Spend the time on keywords instead.
+
 ---
 
 ## 6. Hand over (2 min)
@@ -155,6 +184,41 @@ the README.
 - [ ] Tell the team in the group chat that the backend is live
 - [ ] Keep the Lambda **Monitor** tab open during the demo recording so you can see
       errors as they happen
+
+---
+
+## 7. Tonight's go/no-go — Saturday, before anyone sleeps
+
+**Submission closes midnight IST Sunday 20 December.** That is one day. Make this
+call tonight as a team, out loud, and write the decision in the group chat.
+
+**The question:** is the voice feature (record → S3 → Transcribe → draft card) working
+end to end, on the deployed app, with a real audio file?
+
+- [ ] **Yes, it works** → keep it. Record section 6 of the video script tomorrow.
+- [ ] **No, or "almost"** → **cut it tonight.** Do not spend Sunday on it.
+
+### If you cut it
+
+Cutting is a legitimate choice and costs you very little. Do this:
+
+- [ ] Hide the second tab in `frontend/index.html` (Person 3 — one line, don't delete
+      the code; it stays in the repo as built-and-shelved)
+- [ ] Delete **section 6** from `docs/VIDEO-SCRIPT.md` and give those 16 seconds to
+      section 4, the safety filter — which is the part that actually wins
+- [ ] In `SUBMISSION.md`, move voice from what it *does* to **"What's next"**
+- [ ] Say nothing about it in the video. A feature you never mention is not a missing
+      feature
+
+### Why cutting is safe
+
+Your project does not win on the voice feature. It wins on the safety filter — same
+question, different person, different answer, with the reason shown. That demo needs
+Lambda, Bedrock and the library, all of which work. Voice is a nice second act, and a
+broken second act on camera is worse than no second act.
+
+**What you must not cut:** the AWS console shots in section 5. The Rules require the
+video to *show* AWS, so those are scored, not optional.
 
 ---
 

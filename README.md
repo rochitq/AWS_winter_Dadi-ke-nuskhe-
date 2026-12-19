@@ -71,7 +71,7 @@ docs/lambda-test-event.json  test payload for the Lambda Test tab
 tools/local_demo.py          runs the app on your own machine, no AWS needed
 tools/validate_nuskhe.py     checks the library before you commit
 tools/merge_nuskhe.py        merges the draft entries into the library
-docs/draft-nuskhe-additions.json   13 proposed entries, pending human review
+docs/draft-nuskhe-additions.json   13 drafted entries (already merged; keep as a record)
 ```
 
 ### Adding remedies
