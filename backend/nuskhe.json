@@ -3,69 +3,186 @@
     "id": "haldi-doodh",
     "name": "Haldi Doodh (Turmeric Milk)",
     "type": "remedy",
-    "helps_with": ["cold", "cough", "sore throat", "body ache", "khansi", "sardi", "gala kharab"],
-    "ingredients": ["1 glass warm milk", "1/2 teaspoon turmeric (haldi) powder", "A pinch of black pepper (optional)"],
-    "steps": ["Warm the milk until it is hot but comfortable to sip.", "Stir in the turmeric and black pepper.", "Drink it slowly while warm, preferably before bed.", "Skip added sugar."],
-    "avoid_for": ["infant", "dairy"],
+    "helps_with": [
+      "cold",
+      "cough",
+      "sore throat",
+      "body ache",
+      "khansi",
+      "sardi",
+      "gala kharab"
+    ],
+    "ingredients": [
+      "1 glass warm milk",
+      "1/2 teaspoon turmeric (haldi) powder",
+      "A pinch of black pepper (optional)"
+    ],
+    "steps": [
+      "Warm the milk until it is hot but comfortable to sip.",
+      "Stir in the turmeric and black pepper.",
+      "Drink it slowly while warm, preferably before bed.",
+      "Skip added sugar."
+    ],
+    "avoid_for": [
+      "infant",
+      "dairy"
+    ],
     "see_doctor_if": "Fever lasts more than 3 days, cough lasts more than 2 weeks, or breathing feels difficult."
   },
   {
     "id": "adrak-tulsi-kadha",
     "name": "Adrak Tulsi Kadha (Ginger Basil Tea)",
     "type": "remedy",
-    "helps_with": ["cold", "cough", "sore throat", "blocked nose", "sardi", "khansi", "gala kharab"],
-    "ingredients": ["1 cup water", "1 small piece fresh ginger (adrak), crushed", "5 to 6 tulsi leaves", "2 to 3 black peppercorns"],
-    "steps": ["Boil the water with ginger, tulsi and pepper for 5 minutes.", "Strain into a cup and let it cool a little.", "Sip warm, one cup at a time."],
-    "avoid_for": ["infant", "pregnant"],
+    "helps_with": [
+      "cold",
+      "cough",
+      "sore throat",
+      "blocked nose",
+      "sardi",
+      "khansi",
+      "gala kharab"
+    ],
+    "ingredients": [
+      "1 cup water",
+      "1 small piece fresh ginger (adrak), crushed",
+      "5 to 6 tulsi leaves",
+      "2 to 3 black peppercorns"
+    ],
+    "steps": [
+      "Boil the water with ginger, tulsi and pepper for 5 minutes.",
+      "Strain into a cup and let it cool a little.",
+      "Sip warm, one cup at a time."
+    ],
+    "avoid_for": [
+      "infant",
+      "pregnant"
+    ],
     "see_doctor_if": "Symptoms get worse after 3 days, you have a high fever, or you feel short of breath."
   },
   {
     "id": "shahad-adrak",
     "name": "Shahad Adrak (Honey and Ginger)",
     "type": "remedy",
-    "helps_with": ["dry cough", "cough", "sore throat", "khansi", "gala kharab"],
-    "ingredients": ["1 teaspoon fresh ginger juice", "1 teaspoon honey"],
-    "steps": ["Mix the ginger juice and honey.", "Take it slowly by the spoonful.", "Do not eat or drink anything for a few minutes afterwards."],
-    "avoid_for": ["infant", "diabetic"],
+    "helps_with": [
+      "dry cough",
+      "cough",
+      "sore throat",
+      "khansi",
+      "gala kharab"
+    ],
+    "ingredients": [
+      "1 teaspoon fresh ginger juice",
+      "1 teaspoon honey"
+    ],
+    "steps": [
+      "Mix the ginger juice and honey.",
+      "Take it slowly by the spoonful.",
+      "Do not eat or drink anything for a few minutes afterwards."
+    ],
+    "avoid_for": [
+      "infant",
+      "diabetic"
+    ],
     "see_doctor_if": "The cough lasts more than 2 weeks, you cough up blood, or the child has trouble breathing."
   },
   {
     "id": "namak-gargle",
     "name": "Namak Paani Gargle (Warm Salt Water)",
     "type": "remedy",
-    "helps_with": ["sore throat", "throat pain", "gala dard", "gala kharab", "cold"],
-    "ingredients": ["1 glass warm water", "1/2 teaspoon salt"],
-    "steps": ["Dissolve the salt fully in the warm water.", "Gargle for 20 to 30 seconds, then spit it out. Do not swallow.", "Repeat 2 to 3 times a day."],
-    "avoid_for": ["infant"],
+    "helps_with": [
+      "sore throat",
+      "throat pain",
+      "gala dard",
+      "gala kharab",
+      "cold"
+    ],
+    "ingredients": [
+      "1 glass warm water",
+      "1/2 teaspoon salt"
+    ],
+    "steps": [
+      "Dissolve the salt fully in the warm water.",
+      "Gargle for 20 to 30 seconds, then spit it out. Do not swallow.",
+      "Repeat 2 to 3 times a day."
+    ],
+    "avoid_for": [
+      "infant"
+    ],
     "see_doctor_if": "Throat pain makes it hard to swallow, white patches appear, or fever lasts more than 3 days. Only for children old enough to gargle without swallowing."
   },
   {
     "id": "bhap",
     "name": "Bhap (Steam Inhalation)",
     "type": "remedy",
-    "helps_with": ["blocked nose", "cold", "congestion", "naak band", "sardi"],
-    "ingredients": ["A bowl of hot water", "A towel", "A few ajwain seeds (optional)"],
-    "steps": ["Pour hot (not boiling) water into a wide bowl and keep it on a steady table.", "Lean over it at a safe distance and cover your head with the towel.", "Breathe slowly for 5 minutes, then stop and rest.", "Never use boiling water close to your face."],
-    "avoid_for": ["infant"],
+    "helps_with": [
+      "blocked nose",
+      "cold",
+      "congestion",
+      "naak band",
+      "sardi"
+    ],
+    "ingredients": [
+      "A bowl of hot water",
+      "A towel",
+      "A few ajwain seeds (optional)"
+    ],
+    "steps": [
+      "Pour hot (not boiling) water into a wide bowl and keep it on a steady table.",
+      "Lean over it at a safe distance and cover your head with the towel.",
+      "Breathe slowly for 5 minutes, then stop and rest.",
+      "Never use boiling water close to your face."
+    ],
+    "avoid_for": [
+      "infant"
+    ],
     "see_doctor_if": "You feel dizzy, breathing gets harder, or the blocked nose lasts more than 10 days. Children must be supervised by an adult at all times."
   },
   {
     "id": "ajwain-potli",
     "name": "Ajwain Potli (Warm Carom Seed Pouch)",
     "type": "remedy",
-    "helps_with": ["blocked nose", "chest congestion", "cold", "headache from cold", "naak band"],
-    "ingredients": ["2 tablespoons ajwain (carom seeds)", "A clean thin cotton cloth"],
-    "steps": ["Dry roast the ajwain on a pan for 1 to 2 minutes.", "Tie it in the cloth to make a small pouch.", "Test the warmth on your wrist first, then hold it gently near the nose or on the chest.", "Do not press a hot pouch on skin."],
-    "avoid_for": ["infant"],
+    "helps_with": [
+      "blocked nose",
+      "chest congestion",
+      "cold",
+      "headache from cold",
+      "naak band"
+    ],
+    "ingredients": [
+      "2 tablespoons ajwain (carom seeds)",
+      "A clean thin cotton cloth"
+    ],
+    "steps": [
+      "Dry roast the ajwain on a pan for 1 to 2 minutes.",
+      "Tie it in the cloth to make a small pouch.",
+      "Test the warmth on your wrist first, then hold it gently near the nose or on the chest.",
+      "Do not press a hot pouch on skin."
+    ],
+    "avoid_for": [
+      "infant"
+    ],
     "see_doctor_if": "Chest pain, wheezing or difficulty breathing appears."
   },
   {
     "id": "nariyal-tel-lips-skin",
     "name": "Nariyal Tel for Chapped Lips and Dry Skin",
     "type": "remedy",
-    "helps_with": ["chapped lips", "dry skin", "cracked heels", "dry lips", "hont fatna", "skin dry"],
-    "ingredients": ["A little pure coconut oil"],
-    "steps": ["Test a tiny amount on your arm first.", "Apply a thin layer on lips or dry skin after washing, and before sleeping.", "Repeat morning and night."],
+    "helps_with": [
+      "chapped lips",
+      "dry skin",
+      "cracked heels",
+      "dry lips",
+      "hont fatna",
+      "skin dry"
+    ],
+    "ingredients": [
+      "A little pure coconut oil"
+    ],
+    "steps": [
+      "Test a tiny amount on your arm first.",
+      "Apply a thin layer on lips or dry skin after washing, and before sleeping.",
+      "Repeat morning and night."
+    ],
     "avoid_for": [],
     "see_doctor_if": "Skin becomes red, swollen or painful, cracks bleed, or there is no improvement in 1 week."
   },
@@ -73,29 +190,76 @@
     "id": "til-tel-malish",
     "name": "Til Tel Malish (Warm Sesame Oil Massage)",
     "type": "remedy",
-    "helps_with": ["stiff joints", "joint stiffness", "body ache", "winter stiffness", "jodon mein akadan"],
-    "ingredients": ["2 tablespoons sesame oil (til ka tel)"],
-    "steps": ["Warm the oil slightly. It must feel pleasantly warm, not hot.", "Massage gently on stiff joints in slow circles for 5 to 10 minutes.", "Wipe off or bathe after 15 to 20 minutes and keep the area covered."],
-    "avoid_for": ["sesame"],
+    "helps_with": [
+      "stiff joints",
+      "joint stiffness",
+      "body ache",
+      "winter stiffness",
+      "jodon mein akadan"
+    ],
+    "ingredients": [
+      "2 tablespoons sesame oil (til ka tel)"
+    ],
+    "steps": [
+      "Warm the oil slightly. It must feel pleasantly warm, not hot.",
+      "Massage gently on stiff joints in slow circles for 5 to 10 minutes.",
+      "Wipe off or bathe after 15 to 20 minutes and keep the area covered."
+    ],
+    "avoid_for": [
+      "sesame"
+    ],
     "see_doctor_if": "A joint is swollen, red or hot, pain follows an injury, or pain lasts more than 2 weeks."
   },
   {
     "id": "jeera-ajwain-paani",
     "name": "Jeera Ajwain Paani (Digestion Water)",
     "type": "remedy",
-    "helps_with": ["indigestion", "bloating", "gas", "heavy food", "pet dard", "acidity from heavy winter food"],
-    "ingredients": ["1 glass water", "1/2 teaspoon cumin (jeera)", "1/4 teaspoon ajwain"],
-    "steps": ["Boil the water with jeera and ajwain for 5 minutes.", "Strain and sip warm after a heavy meal."],
-    "avoid_for": ["infant", "pregnant"],
+    "helps_with": [
+      "indigestion",
+      "bloating",
+      "gas",
+      "heavy food",
+      "pet dard",
+      "acidity from heavy winter food"
+    ],
+    "ingredients": [
+      "1 glass water",
+      "1/2 teaspoon cumin (jeera)",
+      "1/4 teaspoon ajwain"
+    ],
+    "steps": [
+      "Boil the water with jeera and ajwain for 5 minutes.",
+      "Strain and sip warm after a heavy meal."
+    ],
+    "avoid_for": [
+      "infant",
+      "pregnant"
+    ],
     "see_doctor_if": "Stomach pain is severe, you vomit repeatedly, or there is blood in the stool."
   },
   {
     "id": "amla-chutney",
     "name": "Amla Chutney (Fresh Gooseberry)",
     "type": "recipe",
-    "helps_with": ["immunity", "winter diet", "vitamin c", "weak immunity", "taste"],
-    "ingredients": ["3 to 4 fresh amla", "1 small piece ginger", "A handful of coriander leaves", "1 green chilli (optional)", "Salt to taste"],
-    "steps": ["Deseed and chop the amla.", "Grind with ginger, coriander, chilli and salt, adding a little water.", "Eat a spoonful with meals. Store in the fridge and finish within 3 days."],
+    "helps_with": [
+      "immunity",
+      "winter diet",
+      "vitamin c",
+      "weak immunity",
+      "taste"
+    ],
+    "ingredients": [
+      "3 to 4 fresh amla",
+      "1 small piece ginger",
+      "A handful of coriander leaves",
+      "1 green chilli (optional)",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Deseed and chop the amla.",
+      "Grind with ginger, coriander, chilli and salt, adding a little water.",
+      "Eat a spoonful with meals. Store in the fridge and finish within 3 days."
+    ],
     "avoid_for": [],
     "see_doctor_if": "You have a stomach ulcer or take regular medicines, ask your doctor before eating amla daily."
   },
@@ -103,40 +267,509 @@
     "id": "gajar-halwa",
     "name": "Gajar Ka Halwa",
     "type": "recipe",
-    "helps_with": ["winter dessert", "festive sweet", "gajar", "sweet craving", "christmas", "festival"],
-    "ingredients": ["500 g red carrots, grated", "2 tablespoons ghee", "1/2 litre milk", "4 to 5 tablespoons sugar or jaggery", "2 cardamoms, crushed"],
-    "steps": ["Heat the ghee and cook the grated carrots for 5 minutes.", "Add the milk and cook on medium heat, stirring often, until it dries up (about 30 to 40 minutes).", "Add the sugar and cardamom and cook until the halwa leaves the sides of the pan.", "Serve warm."],
-    "avoid_for": ["dairy", "diabetic"],
+    "helps_with": [
+      "winter dessert",
+      "festive sweet",
+      "gajar",
+      "sweet craving",
+      "christmas",
+      "festival"
+    ],
+    "ingredients": [
+      "500 g red carrots, grated",
+      "2 tablespoons ghee",
+      "1/2 litre milk",
+      "4 to 5 tablespoons sugar or jaggery",
+      "2 cardamoms, crushed"
+    ],
+    "steps": [
+      "Heat the ghee and cook the grated carrots for 5 minutes.",
+      "Add the milk and cook on medium heat, stirring often, until it dries up (about 30 to 40 minutes).",
+      "Add the sugar and cardamom and cook until the halwa leaves the sides of the pan.",
+      "Serve warm."
+    ],
+    "avoid_for": [
+      "dairy",
+      "diabetic"
+    ],
     "see_doctor_if": "You are managing diabetes or watching your sugar - ask your doctor what portion suits you."
   },
   {
     "id": "sarson-saag-makki",
     "name": "Sarson Ka Saag with Makki Ki Roti",
     "type": "recipe",
-    "helps_with": ["winter meal", "warm lunch", "festive meal", "sarson", "saag", "dinner"],
-    "ingredients": ["500 g sarson (mustard greens)", "250 g palak (spinach)", "1 onion, 1 inch ginger, 4 garlic cloves", "2 green chillies", "1 tablespoon makki flour (to thicken)", "Ghee and salt", "Makki atta for the rotis"],
-    "steps": ["Wash and chop the greens, and pressure cook them with ginger, garlic, chilli and a little water for 4 to 5 whistles.", "Cool a little and blend coarsely, then cook again with the makki flour for 10 minutes.", "Make a tadka with ghee, onion and garlic and pour it over the saag.", "Make rotis from makki atta with warm water, and serve hot with a spoon of ghee."],
-    "avoid_for": ["dairy"],
+    "helps_with": [
+      "winter meal",
+      "warm lunch",
+      "festive meal",
+      "sarson",
+      "saag",
+      "dinner"
+    ],
+    "ingredients": [
+      "500 g sarson (mustard greens)",
+      "250 g palak (spinach)",
+      "1 onion, 1 inch ginger, 4 garlic cloves",
+      "2 green chillies",
+      "1 tablespoon makki flour (to thicken)",
+      "Ghee and salt",
+      "Makki atta for the rotis"
+    ],
+    "steps": [
+      "Wash and chop the greens, and pressure cook them with ginger, garlic, chilli and a little water for 4 to 5 whistles.",
+      "Cool a little and blend coarsely, then cook again with the makki flour for 10 minutes.",
+      "Make a tadka with ghee, onion and garlic and pour it over the saag.",
+      "Make rotis from makki atta with warm water, and serve hot with a spoon of ghee."
+    ],
+    "avoid_for": [
+      "dairy"
+    ],
     "see_doctor_if": "You are on a restricted diet or feel unwell after eating - check with your doctor."
   },
   {
     "id": "gond-ke-laddu",
     "name": "Gond Ke Laddu",
     "type": "recipe",
-    "helps_with": ["winter energy", "winter sweet", "festive sweet", "laddu", "strength food"],
-    "ingredients": ["50 g edible gond (gum)", "1 cup whole wheat flour", "1/2 cup ghee", "1/2 cup mixed chopped nuts", "3/4 cup jaggery powder", "1/2 teaspoon cardamom powder"],
-    "steps": ["Fry the gond in a little hot ghee until it puffs up, then crush it.", "Roast the flour in the remaining ghee on low heat until golden and fragrant.", "Mix in the gond, nuts and cardamom, and cool slightly.", "Add the jaggery powder, mix well and shape into laddus while still warm."],
-    "avoid_for": ["dairy", "nuts", "gluten", "diabetic"],
+    "helps_with": [
+      "winter energy",
+      "winter sweet",
+      "festive sweet",
+      "laddu",
+      "strength food"
+    ],
+    "ingredients": [
+      "50 g edible gond (gum)",
+      "1 cup whole wheat flour",
+      "1/2 cup ghee",
+      "1/2 cup mixed chopped nuts",
+      "3/4 cup jaggery powder",
+      "1/2 teaspoon cardamom powder"
+    ],
+    "steps": [
+      "Fry the gond in a little hot ghee until it puffs up, then crush it.",
+      "Roast the flour in the remaining ghee on low heat until golden and fragrant.",
+      "Mix in the gond, nuts and cardamom, and cool slightly.",
+      "Add the jaggery powder, mix well and shape into laddus while still warm."
+    ],
+    "avoid_for": [
+      "dairy",
+      "nuts",
+      "gluten",
+      "diabetic"
+    ],
     "see_doctor_if": "You are pregnant, diabetic or on a restricted diet - these are very rich, so ask your doctor about portions."
   },
   {
     "id": "panjiri",
     "name": "Panjiri",
     "type": "recipe",
-    "helps_with": ["winter energy", "winter sweet", "festive sweet", "strength food", "prasad"],
-    "ingredients": ["1 cup whole wheat flour", "3/4 cup ghee", "1/2 cup powdered sugar or jaggery", "1/4 cup makhana", "1/4 cup chopped almonds and cashews", "1 tablespoon edible gum (optional)"],
-    "steps": ["Roast the flour in 1/2 cup ghee on low heat for 10 to 12 minutes until golden.", "Roast makhana and nuts in the remaining ghee and crush the makhana.", "Combine everything with the sugar and mix well.", "Store in an airtight jar. Eat 1 to 2 spoonfuls in the morning."],
-    "avoid_for": ["dairy", "nuts", "gluten", "diabetic"],
+    "helps_with": [
+      "winter energy",
+      "winter sweet",
+      "festive sweet",
+      "strength food",
+      "prasad"
+    ],
+    "ingredients": [
+      "1 cup whole wheat flour",
+      "3/4 cup ghee",
+      "1/2 cup powdered sugar or jaggery",
+      "1/4 cup makhana",
+      "1/4 cup chopped almonds and cashews",
+      "1 tablespoon edible gum (optional)"
+    ],
+    "steps": [
+      "Roast the flour in 1/2 cup ghee on low heat for 10 to 12 minutes until golden.",
+      "Roast makhana and nuts in the remaining ghee and crush the makhana.",
+      "Combine everything with the sugar and mix well.",
+      "Store in an airtight jar. Eat 1 to 2 spoonfuls in the morning."
+    ],
+    "avoid_for": [
+      "dairy",
+      "nuts",
+      "gluten",
+      "diabetic"
+    ],
     "see_doctor_if": "You are pregnant, diabetic or on a restricted diet - these are very rich, so ask your doctor about portions."
+  },
+  {
+    "id": "kali-mirch-shahad",
+    "name": "Kali Mirch Shahad (Black Pepper in Honey)",
+    "type": "remedy",
+    "helps_with": [
+      "dry cough",
+      "cough",
+      "sore throat",
+      "khansi",
+      "sukhi khansi",
+      "gala kharab"
+    ],
+    "ingredients": [
+      "1 teaspoon honey (shahad)",
+      "A small pinch of freshly ground black pepper (kali mirch)"
+    ],
+    "steps": [
+      "Grind two or three peppercorns fresh, so they are still fragrant.",
+      "Stir the pepper into the honey.",
+      "Take it slowly off the spoon, once or twice a day.",
+      "Never give honey to a child under one year old."
+    ],
+    "avoid_for": [
+      "infant",
+      "diabetic"
+    ],
+    "see_doctor_if": "The cough lasts more than 2 weeks, you cough up blood, or fever lasts more than 3 days."
+  },
+  {
+    "id": "gud-adrak",
+    "name": "Gud Adrak (Jaggery and Ginger)",
+    "type": "remedy",
+    "helps_with": [
+      "cold",
+      "cough",
+      "sore throat",
+      "sardi",
+      "khansi",
+      "winter chill",
+      "thand lagna"
+    ],
+    "ingredients": [
+      "1 small piece of jaggery (gud), about 1 tablespoon",
+      "1/2 inch fresh ginger (adrak), grated"
+    ],
+    "steps": [
+      "Warm the jaggery in a small pan until it just softens.",
+      "Mix in the grated ginger and take it off the heat.",
+      "Let it cool enough to eat, then have a small piece after meals.",
+      "Once or twice a day is enough."
+    ],
+    "avoid_for": [
+      "diabetic",
+      "infant"
+    ],
+    "see_doctor_if": "Fever lasts more than 3 days, or the cold does not improve in a week."
+  },
+  {
+    "id": "ajwain-kadha",
+    "name": "Ajwain Kadha (Carom Seed Decoction)",
+    "type": "remedy",
+    "helps_with": [
+      "blocked nose",
+      "chest congestion",
+      "cold",
+      "naak band",
+      "sardi",
+      "cough",
+      "khansi"
+    ],
+    "ingredients": [
+      "1 teaspoon carom seeds (ajwain)",
+      "1 cup water",
+      "A pinch of rock salt (optional)"
+    ],
+    "steps": [
+      "Boil the water with the ajwain.",
+      "Simmer for about 5 minutes until the water turns pale and smells strong.",
+      "Strain into a cup and add a pinch of salt if you like.",
+      "Sip while warm, once or twice a day."
+    ],
+    "avoid_for": [
+      "pregnant",
+      "infant"
+    ],
+    "see_doctor_if": "Breathing feels difficult, there is chest pain, or the congestion lasts more than a week."
+  },
+  {
+    "id": "tulsi-kali-mirch-chai",
+    "name": "Tulsi Kali Mirch Chai (Basil and Pepper Tea)",
+    "type": "remedy",
+    "helps_with": [
+      "cold",
+      "cough",
+      "sore throat",
+      "immunity",
+      "sardi",
+      "khansi",
+      "gala kharab"
+    ],
+    "ingredients": [
+      "8 to 10 fresh tulsi (holy basil) leaves",
+      "3 or 4 black peppercorns, lightly crushed",
+      "1 cup water"
+    ],
+    "steps": [
+      "Bring the water to a boil with the crushed peppercorns.",
+      "Add the tulsi leaves, cover, and let it sit off the heat for 5 minutes.",
+      "Strain and sip while warm.",
+      "Up to twice a day."
+    ],
+    "avoid_for": [
+      "pregnant",
+      "infant"
+    ],
+    "see_doctor_if": "Symptoms last more than a week, or fever lasts more than 3 days."
+  },
+  {
+    "id": "haldi-namak-garara",
+    "name": "Haldi Namak Garara (Turmeric Salt Gargle)",
+    "type": "remedy",
+    "helps_with": [
+      "sore throat",
+      "throat pain",
+      "gala dard",
+      "gala kharab",
+      "tonsils",
+      "throat swelling"
+    ],
+    "ingredients": [
+      "1 glass warm water",
+      "1/2 teaspoon salt",
+      "1/4 teaspoon turmeric (haldi) powder"
+    ],
+    "steps": [
+      "Stir the salt and turmeric into water that is warm, not hot.",
+      "Gargle for about 30 seconds, then spit it out.",
+      "Repeat two or three times a day.",
+      "Do not swallow it."
+    ],
+    "avoid_for": [
+      "infant"
+    ],
+    "see_doctor_if": "You cannot swallow, there is severe pain on one side, or the throat is still bad after 5 days."
+  },
+  {
+    "id": "methi-dana-paani",
+    "name": "Methi Dana Paani (Soaked Fenugreek Water)",
+    "type": "remedy",
+    "helps_with": [
+      "stiff joints",
+      "joint pain",
+      "winter stiffness",
+      "jodon mein dard",
+      "digestion",
+      "acidity"
+    ],
+    "ingredients": [
+      "1 teaspoon fenugreek seeds (methi dana)",
+      "1 glass water"
+    ],
+    "steps": [
+      "Soak the methi seeds in a glass of water overnight.",
+      "In the morning, strain the water into a cup.",
+      "Drink it on an empty stomach.",
+      "The soaked seeds can be chewed if you like the taste."
+    ],
+    "avoid_for": [
+      "pregnant",
+      "infant"
+    ],
+    "see_doctor_if": "A joint is swollen, hot or red, or the pain stops you using it normally."
+  },
+  {
+    "id": "nariyal-tel-champi",
+    "name": "Nariyal Tel Champi (Warm Coconut Oil Head Massage)",
+    "type": "remedy",
+    "helps_with": [
+      "dry scalp",
+      "dandruff",
+      "dry hair",
+      "winter dryness",
+      "sir mein khushki",
+      "rookhe baal"
+    ],
+    "ingredients": [
+      "2 tablespoons coconut oil (nariyal tel)"
+    ],
+    "steps": [
+      "Warm the oil slightly, so it is comfortable on the back of your hand.",
+      "Massage it into the scalp with your fingertips for a few minutes.",
+      "Leave it for an hour, or overnight if you prefer.",
+      "Wash it out with a mild shampoo."
+    ],
+    "avoid_for": [],
+    "see_doctor_if": "The scalp is red, painful, bleeding, or has sores or patches that spread."
+  },
+  {
+    "id": "sarson-tel-malish",
+    "name": "Sarson Tel Malish (Warm Mustard Oil Massage)",
+    "type": "remedy",
+    "helps_with": [
+      "body ache",
+      "winter chill",
+      "cold feet",
+      "stiff joints",
+      "badan dard",
+      "akadan",
+      "thand"
+    ],
+    "ingredients": [
+      "3 tablespoons mustard oil (sarson ka tel)",
+      "2 cloves garlic, lightly crushed (optional)",
+      "A few carom seeds (ajwain) (optional)"
+    ],
+    "steps": [
+      "Warm the oil gently, with the garlic and ajwain if you are using them.",
+      "Let it cool until it is comfortable to touch, then strain out the bits.",
+      "Massage into the legs, feet, back or shoulders.",
+      "For outside use only. Keep warm afterwards."
+    ],
+    "avoid_for": [
+      "infant"
+    ],
+    "see_doctor_if": "The skin turns red, itchy or burns, or a joint stays swollen and painful."
+  },
+  {
+    "id": "khajoor-doodh",
+    "name": "Khajoor Doodh (Dates in Warm Milk)",
+    "type": "remedy",
+    "helps_with": [
+      "winter energy",
+      "weakness",
+      "tiredness",
+      "kamzori",
+      "winter diet",
+      "strength"
+    ],
+    "ingredients": [
+      "2 or 3 soft dates (khajoor), pitted and chopped",
+      "1 glass milk"
+    ],
+    "steps": [
+      "Warm the milk with the chopped dates.",
+      "Simmer for 2 or 3 minutes so the dates soften into it.",
+      "Drink it warm, ideally in the evening.",
+      "Check that every date stone has been removed."
+    ],
+    "avoid_for": [
+      "dairy",
+      "diabetic",
+      "infant"
+    ],
+    "see_doctor_if": "Tiredness lasts more than a few weeks, or comes with breathlessness or weight loss."
+  },
+  {
+    "id": "til-gud-laddu",
+    "name": "Til Gud Laddu (Sesame and Jaggery Laddu)",
+    "type": "recipe",
+    "helps_with": [
+      "winter sweet",
+      "festive sweet",
+      "makar sankranti",
+      "sankranti",
+      "winter energy",
+      "til",
+      "laddu"
+    ],
+    "ingredients": [
+      "1 cup sesame seeds (til)",
+      "3/4 cup jaggery (gud), grated",
+      "1 teaspoon ghee",
+      "1/4 teaspoon cardamom powder"
+    ],
+    "steps": [
+      "Dry roast the sesame seeds on low heat until they start to pop. Keep them moving.",
+      "In the same pan, melt the ghee and the jaggery until it just turns syrupy.",
+      "Mix in the roasted sesame and the cardamom, and take it off the heat.",
+      "While it is still warm enough to handle, roll into small balls.",
+      "Cool completely before storing."
+    ],
+    "avoid_for": [
+      "sesame",
+      "diabetic",
+      "dairy"
+    ],
+    "see_doctor_if": "You are managing diabetes or watching your sugar - ask your doctor what portion suits you."
+  },
+  {
+    "id": "makhana-kheer",
+    "name": "Makhana Kheer (Fox Nut Pudding)",
+    "type": "recipe",
+    "helps_with": [
+      "winter dessert",
+      "festive sweet",
+      "kheer",
+      "vrat food",
+      "winter diet",
+      "makhana"
+    ],
+    "ingredients": [
+      "1 cup makhana (fox nuts)",
+      "1 litre full cream milk",
+      "4 tablespoons sugar",
+      "8 to 10 almonds, slivered",
+      "2 cardamoms, crushed",
+      "1 teaspoon ghee"
+    ],
+    "steps": [
+      "Roast the makhana in the ghee until crisp, then break most of them roughly.",
+      "Boil the milk and let it reduce a little, stirring so it does not catch.",
+      "Add the makhana and simmer for 10 to 15 minutes until soft.",
+      "Stir in the sugar, almonds and cardamom and cook for 2 more minutes.",
+      "Serve warm in winter."
+    ],
+    "avoid_for": [
+      "dairy",
+      "nuts",
+      "diabetic"
+    ],
+    "see_doctor_if": "You are managing diabetes or on a restricted diet - ask your doctor what portion suits you."
+  },
+  {
+    "id": "shakarkandi-chaat",
+    "name": "Shakarkandi Chaat (Roasted Sweet Potato Chaat)",
+    "type": "recipe",
+    "helps_with": [
+      "winter snack",
+      "evening snack",
+      "street food",
+      "shakarkandi",
+      "warm snack",
+      "winter food"
+    ],
+    "ingredients": [
+      "2 sweet potatoes (shakarkandi)",
+      "1/2 lemon",
+      "1/2 teaspoon chaat masala",
+      "A pinch of black salt",
+      "A pinch of roasted cumin powder"
+    ],
+    "steps": [
+      "Roast the sweet potatoes whole until a knife goes through easily, then peel.",
+      "Cut into thick cubes while still warm.",
+      "Squeeze over the lemon and sprinkle the chaat masala, black salt and cumin.",
+      "Toss gently and eat warm."
+    ],
+    "avoid_for": [],
+    "see_doctor_if": "You are managing diabetes - sweet potato raises blood sugar, so ask your doctor about portions."
+  },
+  {
+    "id": "bajre-ki-roti",
+    "name": "Bajre Ki Roti (Pearl Millet Flatbread)",
+    "type": "recipe",
+    "helps_with": [
+      "winter meal",
+      "warm dinner",
+      "bajra",
+      "winter food",
+      "gluten free roti",
+      "roti"
+    ],
+    "ingredients": [
+      "1 cup bajra (pearl millet) flour",
+      "Warm water, as needed",
+      "A pinch of salt",
+      "Ghee to serve"
+    ],
+    "steps": [
+      "Mix the bajra flour with a pinch of salt and enough warm water to make a soft dough.",
+      "Knead well. The dough has no gluten, so work it between your palms rather than rolling thin.",
+      "Pat into a round roti using your hands or between two sheets.",
+      "Cook on a hot tawa, pressing gently, until brown spots appear on both sides.",
+      "Serve hot with ghee, saag or jaggery."
+    ],
+    "avoid_for": [
+      "dairy"
+    ],
+    "see_doctor_if": "You are on a restricted diet or feel unwell after eating - check with your doctor."
   }
 ]

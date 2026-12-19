@@ -31,12 +31,29 @@
   .card h4 { margin:12px 0 4px; }
   .card ul, .card ol { margin:4px 0 4px 20px; padding:0; }
   .doctor { background:#fdecea; border-left:4px solid var(--warn); padding:8px 10px; border-radius:6px; margin-top:10px; }
-  .skipped { background:#fff4e5; border-left:4px solid #e08600; padding:8px 10px; border-radius:6px; margin:8px 0; }
+  .skipped { background:#fff4e5; border-left:5px solid #e08600; padding:12px 14px; border-radius:8px; margin:10px 0; }
+  .skipped strong { display:block; color:#8a5200; margin-bottom:3px; }
+  .skipped .why { font-size:.95rem; opacity:.85; }
+  .badge { display:inline-block; font-size:.7rem; text-transform:uppercase; letter-spacing:.06em;
+           background:var(--soft); color:var(--accent); padding:3px 8px; border-radius:999px;
+           vertical-align:middle; margin-left:8px; font-weight:700; }
+  .count { font-size:.9rem; opacity:.7; margin:4px 0 10px; }
   .emergency { background:#fdecea; border:2px solid var(--warn); padding:14px; border-radius:10px; font-weight:600; }
   .dadi { font-size:1.1rem; padding:12px; background:var(--soft); border-radius:12px; margin-bottom:12px; }
   .muted { opacity:.7; font-size:.9rem; }
   .status { margin:10px 0; font-weight:600; }
   footer { text-align:center; font-size:.85rem; opacity:.75; padding:10px 16px 30px; }
+  button:focus-visible, select:focus-visible, textarea:focus-visible,
+  input:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  @media (max-width: 560px) {
+    header { padding:16px 12px 4px; }
+    header h1 { font-size:1.5rem; }
+    main { padding:8px 12px 40px; }
+    .tabs { flex-direction:column; }
+    .panel { padding:13px; }
+    button.primary { width:100%; }
+    .checks label { display:flex; margin:6px 0; }
+  }
 </style>
 </head>
 <body>
@@ -164,7 +181,9 @@ function listOf(tag, items) { const l = el(tag); (items || []).forEach((i) => l.
 
 function renderCard(c) {
   const d = el("div", undefined, "panel card");
-  d.appendChild(el("h3", c.name));
+  const h = el("h3", c.name);
+  h.appendChild(el("span", c.type === "recipe" ? "Recipe" : "Remedy", "badge"));
+  d.appendChild(h);
   if (c.ingredients && c.ingredients.length) { d.appendChild(el("h4", "You need")); d.appendChild(listOf("ul", c.ingredients)); }
   d.appendChild(el("h4", "How to make it")); d.appendChild(listOf("ol", c.steps));
   if (c.see_doctor_if) d.appendChild(el("div", "See a doctor if: " + c.see_doctor_if, "doctor"));
@@ -205,8 +224,18 @@ $("askBtn").onclick = async () => {
     const out = $("askResult");
     if (r.emergency) { out.appendChild(el("div", r.reply, "emergency")); return; }
     out.appendChild(el("div", r.reply, "dadi"));
+    const nC = (r.cards || []).length, nS = (r.skipped || []).length;
+    if (nC || nS) {
+      out.appendChild(el("p", nC + (nC === 1 ? " nuskha" : " nuskhe") + " for you"
+        + (nS ? ", " + nS + " skipped for your safety" : ""), "count"));
+    }
     (r.cards || []).forEach((c) => out.appendChild(renderCard(c)));
-    (r.skipped || []).forEach((s) => out.appendChild(el("div", "Skipped for your safety: " + s.name + " (" + s.reasons.join("; ") + ")", "skipped")));
+    (r.skipped || []).forEach((s) => {
+      const d = el("div", undefined, "skipped");
+      d.appendChild(el("strong", "Skipped for your safety: " + s.name));
+      d.appendChild(el("div", s.reasons.join("; "), "why"));
+      out.appendChild(d);
+    });
     out.appendChild(el("p", r.disclaimer, "muted"));
   } catch (e) {
     $("askStatus").textContent = "Sorry: " + e.message;

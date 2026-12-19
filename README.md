@@ -65,7 +65,7 @@ instead of going down.
 ```
 frontend/index.html          the whole web app, one file, no build step
 backend/lambda_function.py   the whole backend, one function, five actions
-backend/nuskhe.json          the remedy library (14 entries: 9 remedies, 5 recipes)
+backend/nuskhe.json          the remedy library (27 entries: 18 remedies, 9 recipes)
 docs/s3-cors.json            CORS config to paste into your S3 bucket
 docs/lambda-test-event.json  test payload for the Lambda Test tab
 tools/local_demo.py          runs the app on your own machine, no AWS needed
@@ -76,9 +76,13 @@ docs/draft-nuskhe-additions.json   13 proposed entries, pending human review
 
 ### Adding remedies
 
-There is a batch of drafted entries in `docs/draft-nuskhe-additions.json` waiting to be
-reviewed. **Read them against what your own family actually does** before merging -
-change what is wrong, drop what you do not recognise. Then:
+The 13 drafted entries in `docs/draft-nuskhe-additions.json` have been merged into the
+library. **They still need a human read.** Check them against what your own family
+actually does - correct anything wrong, and delete any entry you do not recognise.
+Pay particular attention to the `avoid_for` tags: those drive the safety filter.
+
+To add more entries, edit `backend/nuskhe.json` directly, or drop them into the draft
+file and run:
 
 ```
 python tools/merge_nuskhe.py --dry-run      see what would be added
@@ -172,7 +176,7 @@ anyway — the Function URL is unauthenticated (see below).
   add.
 - **Anyone can save a card** to the shared library. Human review happens, but there is
   no account behind it.
-- The library is 14 entries and regionally narrow — mostly North Indian winter.
+- The library is 27 entries and regionally narrow — mostly North Indian winter.
 - Remedies are traditional, not clinically reviewed.
 
 ## Tools we used
