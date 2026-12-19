@@ -4,6 +4,9 @@
 
 Built for WeMakeDevs x AWS Winter Hacks 2026 (17–20 Dec 2026).
 
+> **Team note:** run `git pull` before you edit anything, and push as soon as you are
+> done. See [Working together](#working-together) at the bottom.
+
 - **Live app:** [PASTE YOUR AMPLIFY URL]
 - **Demo video:** [PASTE YOUR YOUTUBE URL]
 - **Full writeup:** [SUBMISSION.md](SUBMISSION.md)
@@ -150,6 +153,61 @@ anyway — the Function URL is unauthenticated (see below).
 The initial codebase was generated with **Claude (Anthropic), via Claude Code**. We
 reviewed it, corrected its safety logic, expanded the remedy library, deployed the AWS
 infrastructure, and recorded the voice notes ourselves.
+
+## Working together
+
+**Before you touch a file:**
+
+```
+git pull
+```
+
+**When you are done with a change:**
+
+```
+git add .
+git commit -m "say what you changed"
+git push
+```
+
+Push small changes often. A commit every time something works is better than one big
+commit at midnight.
+
+**Stay in your own file and you will not get conflicts.** Git only gets confused when
+two people change the same file at the same time.
+
+| Who | Owns |
+|---|---|
+| Person 1 (AWS) | `backend/lambda_function.py` — keep it in sync with what is pasted into the Lambda console |
+| Person 2 (content) | `backend/nuskhe.json`, `docs/draft-nuskhe-additions.json` |
+| Person 3 (frontend) | `frontend/index.html` |
+| Person 4 (docs) | `README.md`, `SUBMISSION.md`, everything else in `docs/` |
+
+If you need to change someone else's file, tell them in the group chat first.
+
+**Do not commit the Function URL.** Keep `API_URL = ""` in the repo. Person 3 pastes the
+real URL only into the copy that gets zipped for Amplify. If you push it by accident,
+say so — do not quietly delete it, because it stays in the git history.
+
+**If git says your push was rejected,** someone else pushed first. Run:
+
+```
+git pull --rebase
+git push
+```
+
+If it then reports a conflict, open the file it names. Git marks the clash with
+`<<<<<<<`, `=======` and `>>>>>>>`. Delete those three marker lines, keep the text you
+want, save, then:
+
+```
+git add .
+git rebase --continue
+git push
+```
+
+If that goes wrong and you are short on time, `git rebase --abort` puts everything back
+the way it was.
 
 ## Disclaimer
 
