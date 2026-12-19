@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dadi Ke Nuskhe</title>
+<style>
+  :root { --bg:#fff8ee; --card:#ffffff; --ink:#3b2a1a; --accent:#b4531c; --soft:#f3e3cf; --ok:#2e7d32; --warn:#b3261e; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:24px 16px 8px; text-align:center; }
+  header h1 { margin:0; font-size:2rem; color:var(--accent); }
+  header p { margin:6px 0 0; opacity:.8; }
+  main { max-width:760px; margin:0 auto; padding:12px 16px 60px; }
+  .tabs { display:flex; gap:8px; margin:12px 0; }
+  .tabs button { flex:1; padding:12px; border:2px solid var(--accent); background:#fff; color:var(--accent); border-radius:10px; font-size:1rem; cursor:pointer; }
+  .tabs button.active { background:var(--accent); color:#fff; }
+  section { display:none; }
+  section.active { display:block; }
+  .panel { background:var(--card); border-radius:14px; padding:16px; box-shadow:0 1px 4px rgba(0,0,0,.08); margin-bottom:14px; }
+  label { display:block; font-weight:600; margin:10px 0 4px; }
+  textarea, input[type=text], select { width:100%; padding:10px; font-size:1rem; border:1px solid #d8c3a8; border-radius:8px; font-family:inherit; }
+  textarea { min-height:80px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .row > * { flex:0 0 auto; }
+  .checks label { display:inline-flex; align-items:center; gap:6px; font-weight:400; margin:4px 12px 4px 0; }
+  button.primary { background:var(--accent); color:#fff; border:0; padding:12px 18px; border-radius:10px; font-size:1rem; cursor:pointer; }
+  button.secondary { background:var(--soft); color:var(--ink); border:0; padding:10px 14px; border-radius:10px; font-size:1rem; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .card h3 { margin:0 0 6px; color:var(--accent); }
+  .card h4 { margin:12px 0 4px; }
+  .card ul, .card ol { margin:4px 0 4px 20px; padding:0; }
+  .doctor { background:#fdecea; border-left:4px solid var(--warn); padding:8px 10px; border-radius:6px; margin-top:10px; }
+  .skipped { background:#fff4e5; border-left:4px solid #e08600; padding:8px 10px; border-radius:6px; margin:8px 0; }
+  .emergency { background:#fdecea; border:2px solid var(--warn); padding:14px; border-radius:10px; font-weight:600; }
+  .dadi { font-size:1.1rem; padding:12px; background:var(--soft); border-radius:12px; margin-bottom:12px; }
+  .muted { opacity:.7; font-size:.9rem; }
+  .status { margin:10px 0; font-weight:600; }
+  footer { text-align:center; font-size:.85rem; opacity:.75; padding:10px 16px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dadi Ke Nuskhe</h1>
+  <p>Winter home remedies and recipes, with a safety check before every suggestion.</p>
+</header>
+
+<main>
+  <div class="tabs">
+    <button id="tabAsk" class="active">Ask Dadi</button>
+    <button id="tabAdd">Add your Dadi's nuskha</button>
+  </div>
+
+  <!-- ASK DADI -->
+  <section id="askSec" class="active">
+    <div class="panel">
+      <label for="q">What is troubling you, or what is in your kitchen?</label>
+      <textarea id="q" placeholder="Example: I have a dry cough and a sore throat"></textarea>
+      <div class="row" style="margin-top:8px">
+        <button class="secondary" id="micBtn" type="button">Speak</button>
+        <select id="lang" aria-label="Reply language">
+          <option value="hinglish">Reply in Hinglish</option>
+          <option value="english">Reply in English</option>
+          <option value="hindi">Reply in Hindi</option>
+        </select>
+        <select id="speechLang" aria-label="Speaking language">
+          <option value="hi-IN">I will speak in Hindi</option>
+          <option value="en-IN">I will speak in English</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="panel">
+      <strong>Is it safe for me?</strong> <span class="muted">(Dadi will skip anything that does not suit you)</span>
+      <label for="age">Who is this for?</label>
+      <select id="age">
+        <option value="adult">Adult or child older than 1 year</option>
+        <option value="infant">Baby under 1 year</option>
+      </select>
+      <div class="checks" style="margin-top:8px">
+        <label><input type="checkbox" id="pregnant"> Pregnant</label>
+        <label><input type="checkbox" id="diabetic"> Diabetic</label>
+      </div>
+      <div class="checks">
+        <span class="muted">Allergies:</span>
+        <label><input type="checkbox" name="allergy" value="dairy"> Milk or ghee</label>
+        <label><input type="checkbox" name="allergy" value="nuts"> Nuts</label>
+        <label><input type="checkbox" name="allergy" value="gluten"> Wheat</label>
+        <label><input type="checkbox" name="allergy" value="sesame"> Sesame</label>
+      </div>
+      <div style="margin-top:12px"><button class="primary" id="askBtn" type="button">Ask Dadi</button></div>
+    </div>
+
+    <div id="askStatus" class="status"></div>
+    <div id="askResult"></div>
+  </section>
+
+  <!-- ADD DADI'S NUSKHA -->
+  <section id="addSec">
+    <div class="panel">
+      <p>Record your dadi (or any elder) explaining a nuskha or recipe, or upload a voice note. We turn it into written text, then you check it before saving.</p>
+      <div class="row">
+        <button class="secondary" id="recBtn" type="button">Start recording</button>
+        <span class="muted">or</span>
+        <input type="file" id="fileIn" accept="audio/*,video/mp4">
+      </div>
+      <label for="tLang">Language spoken</label>
+      <select id="tLang">
+        <option value="hi-IN">Hindi</option>
+        <option value="en-IN">English (India)</option>
+      </select>
+      <div id="recInfo" class="muted" style="margin-top:8px">No recording yet.</div>
+      <div style="margin-top:12px"><button class="primary" id="transBtn" type="button" disabled>Turn into a nuskha card</button></div>
+    </div>
+    <div id="addStatus" class="status"></div>
+    <div id="draft"></div>
+  </section>
+</main>
+
+<footer>
+  Traditional home remedies for comfort, not medical advice. If you feel very unwell, see a doctor.
+</footer>
+
+<script>
+// 1) After you create your Lambda Function URL, paste it between the quotes:
+const API_URL = "";
+// If API_URL is empty, the page runs in DEMO mode with a fake answer so you can test the layout.
+
+const $ = (id) => document.getElementById(id);
+
+async function api(payload) {
+  if (!API_URL) return mock(payload);
+  const r = await fetch(API_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+  const data = await r.json().catch(() => ({ error: "Bad reply from server." }));
+  if (!r.ok || data.error) throw new Error(data.error || "Server error " + r.status);
+  return data;
+}
+
+function mock(p) {
+  return new Promise((res) => setTimeout(() => {
+    if (p.action === "ask") {
+      res({ reply: "Beta, this is DEMO mode. Garam haldi doodh piyo aur aaram karo.", cards: [{
+        name: "Haldi Doodh (Turmeric Milk)", ingredients: ["1 glass warm milk", "1/2 teaspoon turmeric"],
+        steps: ["Warm the milk.", "Stir in the turmeric.", "Sip slowly."], see_doctor_if: "Fever lasts more than 3 days." }],
+        skipped: [{ name: "Shahad Adrak (Honey and Ginger)", reasons: ["contains sugar or honey, not ideal for diabetes"] }],
+        disclaimer: "These are traditional home remedies for comfort, not medical advice." });
+    } else res({ error: "Demo mode: paste your API_URL first." });
+  }, 600));
+}
+
+// ---------- tabs
+function showTab(which) {
+  $("askSec").classList.toggle("active", which === "ask");
+  $("addSec").classList.toggle("active", which === "add");
+  $("tabAsk").classList.toggle("active", which === "ask");
+  $("tabAdd").classList.toggle("active", which === "add");
+}
+$("tabAsk").onclick = () => showTab("ask");
+$("tabAdd").onclick = () => showTab("add");
+
+// ---------- small DOM helpers (textContent only, so user text can never run as code)
+function el(tag, text, cls) { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; }
+function listOf(tag, items) { const l = el(tag); (items || []).forEach((i) => l.appendChild(el("li", i))); return l; }
+
+function renderCard(c) {
+  const d = el("div", undefined, "panel card");
+  d.appendChild(el("h3", c.name));
+  if (c.ingredients && c.ingredients.length) { d.appendChild(el("h4", "You need")); d.appendChild(listOf("ul", c.ingredients)); }
+  d.appendChild(el("h4", "How to make it")); d.appendChild(listOf("ol", c.steps));
+  if (c.see_doctor_if) d.appendChild(el("div", "See a doctor if: " + c.see_doctor_if, "doctor"));
+  if (c.source === "family") d.appendChild(el("div", "From a family nuskha added by a user", "muted"));
+  return d;
+}
+
+// ---------- speech to text (browser feature, works best in Chrome)
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let recognition = null;
+$("micBtn").onclick = () => {
+  if (!SR) { alert("Speaking is not supported in this browser. Please use Chrome, or type your problem."); return; }
+  if (recognition) { recognition.stop(); return; }
+  recognition = new SR();
+  recognition.lang = $("speechLang").value;
+  recognition.interimResults = false;
+  recognition.onresult = (e) => { $("q").value = (($("q").value ? $("q").value + " " : "") + e.results[0][0].transcript).trim(); };
+  recognition.onend = () => { recognition = null; $("micBtn").textContent = "Speak"; };
+  recognition.onerror = () => { recognition = null; $("micBtn").textContent = "Speak"; };
+  recognition.start();
+  $("micBtn").textContent = "Listening... (tap to stop)";
+};
+
+// ---------- ask dadi
+$("askBtn").onclick = async () => {
+  const text = $("q").value.trim();
+  if (!text) { $("askStatus").textContent = "Please type or speak your problem first."; return; }
+  const profile = {
+    age_group: $("age").value,
+    pregnant: $("pregnant").checked,
+    diabetic: $("diabetic").checked,
+    allergies: [...document.querySelectorAll("input[name=allergy]:checked")].map((x) => x.value),
+  };
+  $("askBtn").disabled = true; $("askStatus").textContent = "Dadi is thinking..."; $("askResult").replaceChildren();
+  try {
+    const r = await api({ action: "ask", text, profile, lang: $("lang").value });
+    $("askStatus").textContent = "";
+    const out = $("askResult");
+    if (r.emergency) { out.appendChild(el("div", r.reply, "emergency")); return; }
+    out.appendChild(el("div", r.reply, "dadi"));
+    (r.cards || []).forEach((c) => out.appendChild(renderCard(c)));
+    (r.skipped || []).forEach((s) => out.appendChild(el("div", "Skipped for your safety: " + s.name + " (" + s.reasons.join("; ") + ")", "skipped")));
+    out.appendChild(el("p", r.disclaimer, "muted"));
+  } catch (e) {
+    $("askStatus").textContent = "Sorry: " + e.message;
+  } finally { $("askBtn").disabled = false; }
+};
+
+// ---------- add dadi's nuskha (record or upload, transcribe, review, save)
+let audioBlob = null, audioExt = "webm", mediaRec = null, chunks = [];
+
+function setAudio(blob, ext, info) { audioBlob = blob; audioExt = ext; $("recInfo").textContent = info; $("transBtn").disabled = false; }
+
+$("recBtn").onclick = async () => {
+  if (mediaRec && mediaRec.state === "recording") { mediaRec.stop(); return; }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    mediaRec = new MediaRecorder(stream); chunks = [];
+    mediaRec.ondataavailable = (e) => chunks.push(e.data);
+    mediaRec.onstop = () => {
+      stream.getTracks().forEach((t) => t.stop());
+      setAudio(new Blob(chunks, { type: "audio/webm" }), "webm", "Recording ready. You can record again or continue.");
+      $("recBtn").textContent = "Record again";
+    };
+    mediaRec.start(); $("recBtn").textContent = "Stop recording"; $("recInfo").textContent = "Recording... speak clearly, then tap Stop.";
+  } catch (e) { alert("Could not use the microphone. Allow microphone access, or upload a file instead."); }
+};
+
+$("fileIn").onchange = (e) => {
+  const f = e.target.files[0]; if (!f) return;
+  const ext = (f.name.split(".").pop() || "").toLowerCase();
+  setAudio(f, ext, "File ready: " + f.name);
+};
+
+function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
+
+$("transBtn").onclick = async () => {
+  if (!API_URL) { $("addStatus").textContent = "Demo mode: this needs your real API_URL."; return; }
+  $("transBtn").disabled = true; $("draft").replaceChildren();
+  try {
+    $("addStatus").textContent = "Uploading...";
+    const up = await api({ action: "upload_url", ext: audioExt });
+    const put = await fetch(up.url, { method: "PUT", headers: { "Content-Type": up.content_type }, body: audioBlob });
+    if (!put.ok) throw new Error("Upload failed. Check the S3 bucket CORS settings.");
+    $("addStatus").textContent = "Converting speech to text...";
+    const { job } = await api({ action: "start_transcribe", key: up.key, language: $("tLang").value });
+    let result = null;
+    for (let i = 0; i < 60; i++) {
+      await sleep(5000);
+      const r = await api({ action: "check_transcribe", job });
+      if (r.status === "COMPLETED") { result = r; break; }
+      if (r.status === "FAILED") throw new Error(r.error || "Transcription failed.");
+    }
+    if (!result) throw new Error("Taking too long. Please try a shorter recording.");
+    $("addStatus").textContent = "Please check the card below and fix any mistakes before saving.";
+    renderDraft(result);
+  } catch (e) { $("addStatus").textContent = "Sorry: " + e.message; }
+  finally { $("transBtn").disabled = false; }
+};
+
+const TAGS = [["infant", "Not for babies under 1"], ["pregnant", "Not in pregnancy"], ["diabetic", "Not for diabetics"],
+  ["dairy", "Contains milk or ghee"], ["nuts", "Contains nuts"], ["gluten", "Contains wheat"], ["sesame", "Contains sesame"]];
+
+function renderDraft(r) {
+  const c = r.card || {};
+  const box = el("div", undefined, "panel");
+  box.appendChild(el("h3", "Review the card"));
+  box.appendChild(el("p", "What was heard: " + r.transcript, "muted"));
+  const f = {};
+  const field = (key, label, value, multiline) => {
+    box.appendChild(el("label", label));
+    f[key] = multiline ? el("textarea") : el("input"); if (!multiline) f[key].type = "text";
+    f[key].value = value; box.appendChild(f[key]);
+  };
+  field("name", "Name", c.name || "");
+  field("helps", "Helps with (separate with commas)", (c.helps_with || []).join(", "));
+  field("ingredients", "Ingredients (one per line)", (c.ingredients || []).join("\n"), true);
+  field("steps", "Steps (one per line)", (c.steps || []).join("\n"), true);
+  field("doctor", "See a doctor if", c.see_doctor_if || "");
+  box.appendChild(el("label", "Who should avoid it?"));
+  const checks = el("div", undefined, "checks"); const boxes = {};
+  TAGS.forEach(([k, t]) => { const l = el("label"); const cb = document.createElement("input"); cb.type = "checkbox";
+    cb.checked = (c.avoid_for || []).includes(k); boxes[k] = cb; l.appendChild(cb); l.appendChild(document.createTextNode(" " + t)); checks.appendChild(l); });
+  box.appendChild(checks);
+  const save = el("button", "Save to Dadi's library", "primary"); save.type = "button"; save.style.marginTop = "12px";
+  save.onclick = async () => {
+    const lines = (s) => s.split("\n").map((x) => x.trim()).filter(Boolean);
+    const card = { name: f.name.value, helps_with: f.helps.value.split(",").map((x) => x.trim()).filter(Boolean),
+      ingredients: lines(f.ingredients.value), steps: lines(f.steps.value), see_doctor_if: f.doctor.value,
+      avoid_for: TAGS.map((t) => t[0]).filter((k) => boxes[k].checked) };
+    save.disabled = true;
+    try { await api({ action: "save_card", card }); $("addStatus").textContent = "Saved! Ask Dadi about it in the first tab."; $("draft").replaceChildren(); }
+    catch (e) { $("addStatus").textContent = "Sorry: " + e.message; save.disabled = false; }
+  };
+  box.appendChild(save);
+  $("draft").replaceChildren(box);
+}
+</script>
+</body>
+</html>
