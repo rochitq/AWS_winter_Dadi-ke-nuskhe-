@@ -68,6 +68,7 @@ backend/lambda_function.py   the whole backend, one function, five actions
 backend/nuskhe.json          the remedy library (14 entries: 9 remedies, 5 recipes)
 docs/s3-cors.json            CORS config to paste into your S3 bucket
 docs/lambda-test-event.json  test payload for the Lambda Test tab
+tools/local_demo.py          runs the app on your own machine, no AWS needed
 tools/validate_nuskhe.py     checks the library before you commit
 tools/merge_nuskhe.py        merges the draft entries into the library
 docs/draft-nuskhe-additions.json   13 proposed entries, pending human review
@@ -104,8 +105,34 @@ rules - read them and decide.
 
 ## Try it without AWS
 
-Open `frontend/index.html` in a browser. With `API_URL` empty the page runs in demo
-mode with a canned answer, so you can see the full UI and the safety banner immediately.
+**Quickest look:** open `frontend/index.html` in a browser. With `API_URL` empty the
+page runs in demo mode with a canned answer, so you see the full UI straight away.
+
+**Better - run the real backend locally:**
+
+```
+python tools/local_demo.py
+```
+
+then open <http://localhost:8000>. No AWS account, no install, standard library only.
+
+The safety filter, the emergency check, the nuskhe library and the card building are
+the **real** `backend/lambda_function.py` - the same code that runs on Lambda. Only the
+**Bedrock call is faked**: a keyword matcher stands in for the AI when choosing which
+nuskhe fit. On real AWS, Nova Lite does that job and understands the question far
+better. The voice-note tab needs real AWS and will say so.
+
+Things worth trying:
+
+| Ask | With | You get |
+|---|---|---|
+| dry cough and sore throat | nothing ticked | 4 remedies |
+| the same question | **Diabetic** ticked | honey and ginger removed, with the reason |
+| the same question | **Baby under 1** | nothing offered, told to see a doctor |
+| I have chest pain | anything | no remedies at all, pointed to 112 |
+
+`tools/local_demo.py` is a development tool. It is not part of the deployed
+architecture.
 
 ## Deploy it
 
