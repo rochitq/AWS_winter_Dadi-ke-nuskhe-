@@ -3,7 +3,7 @@
 **Winter home remedies in your grandmother's voice — that know who they're talking to.**
 
 - **Live app:** [PASTE YOUR AMPLIFY URL]
-- **Repository:** [PASTE YOUR GITHUB URL]
+- **Repository:** https://github.com/rochitq/AWS_winter_Dadi-ke-nuskhe-
 - **Demo video (3 min):** [PASTE YOUR YOUTUBE URL]
 
 ---
